@@ -93,7 +93,11 @@
         "tests/test_feedback.py::FeedbackAndRetryTests.test_feedback_attribution_survives_new_release",
         "tests/test_feedback.py::FeedbackAndRetryTests.test_retry_key_cannot_be_used_for_different_content",
         "tests/test_feedback.py::FeedbackAndRetryTests.test_concurrent_identical_retries_share_response_and_one_audit_event",
-        "tests/test_feedback.py::FeedbackAndRetryTests.test_concurrent_publish_only_one_wins_expected_generation"
+        "tests/test_feedback.py::FeedbackAndRetryTests.test_concurrent_publish_only_one_wins_expected_generation",
+        "tests/test_observability.py::ObservationTests.test_rare_selection_and_memory_at_two_million_exposures",
+        "tests/test_observability.py::ObservationTests.test_archived_generation_readings_survive_a_new_release",
+        "tests/test_observability.py::ObservationTests.test_in_flight_read_keeps_one_snapshot_and_later_read_sees_new_feedback",
+        "tests/test_observability.py::ObservationTests.test_retry_of_feedback_is_counted_once_across_readings"
       ]
     },
     {
